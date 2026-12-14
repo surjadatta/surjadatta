@@ -8,13 +8,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Initializing+Creative+Engineering...;Electronics+%26+Hardware+Developer;Arduino+%7C+ESP32+%7C+IoT+%7C+Robotics;Turning+Ideas+Into+Reality;Building+Technology+For+Tomorrow." alt="Typing animation" />
 </p><p align="center">
   <a href="https://surjadatta.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/◈_PORTFOLIO-00D9FF?style=for-the-badge&labelColor=080D1A" />
+    <img src="https://img.shields.io/badge/◈_PORTFOLIO-FF6868?style=for-the-badge&labelColor=0000" />
   </a>
   <a href="https://github.com/surjadatta">
-    <img src="https://img.shields.io/badge/GITHUB-9B8CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=080D1A" />
+    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=080D1A" />
   </a>
   <a href="https://www.linkedin.com/in/surja-datta-a51529213">
-    <img src="https://img.shields.io/badge/LINKEDIN-00A8E8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080D1A" />
+    <img src="https://img.shields.io/badge/LINKEDIN-062D60?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080D1A" />
   </a>
 </p>
 
@@ -137,13 +137,9 @@ An ESP32-based wireless hardware experimentation project using multiple nRF24L01
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surjadatta&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=00D9FF&text_color=E6EDF3" width="49%" />
 </p><p align="center">
   <img src="https://streak-stats.demolab.com?user=surjadatta&theme=tokyonight&hide_border=true&background=080D1A&ring=00D9FF&fire=9B8CFF&currStreakLabel=00D9FF" width="75%" />
-</p>---
+</p>
 
-"06 / CONTRIBUTION NETWORK"
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=surjadatta&bg_color=080D1A&color=00D9FF&line=9B8CFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
-</p>---
+---
 
 "06 / BEYOND THE CODE"
 
@@ -155,22 +151,6 @@ My interests go beyond programming.
 - 💡 Developing innovative product ideas
 - 🌐 Building toward an electronics technology brand
 
----
-
-"07 / ESTABLISH CONNECTION"
-
-<p align="center">
-  <a href="https://github.com/surjadatta">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/surja-datta-a51529213">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://surjadatta.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" />
-  </a>
-</p><p align="center">
-  <img src="https://komarev.com/ghpvc/?username=surjadatta&style=for-the-badge&color=00D9FF&label=VISITORS" />
 </p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:111B3D,100:050816&height=120&section=footer" width="100%" />
 </p><h3 align="center">⚡ THINK BEYOND LIMITS. BUILD THE FUTURE.</h3><p align="center">
