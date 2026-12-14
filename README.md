@@ -74,15 +74,21 @@ PROGRAMMING & DEVELOPMENT
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/nRF24L01-Wireless-7C5CFF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/IoT-00D9FF?style=for-the-badge" />
-</p>ENGINEERING CAPABILITIES
 
-Domain| Skills
-Electronics| Circuit design, troubleshooting
-Hardware| Soldering, mobile repairing
-Programming| Arduino, Python, C/C++
-Automation| PLC programming, robotics
-Systems| IoT, microcontrollers
-Repair| Home appliance repairing
+</p>ENGINEERING SKILLS
+
+
+
+<p>
+  <img src="https://img.shields.io/badge/Circuit_Design-008577?style=flat-square" />
+  <img src="https://img.shields.io/badge/PCB_Design-008577?style=flat-square" />
+  <img src="https://img.shields.io/badge/PLC_Programming-1769AA?style=flat-square" />
+  <img src="https://img.shields.io/badge/IoT_Development-00AEEF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Robotics-Automation-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Soldering-Hardware-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Electronics-Repair-red?style=flat-square" />
+  
+</p>
 
 ---
 
