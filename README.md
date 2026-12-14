@@ -1,6 +1,9 @@
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111B3D,100:00D9FF&height=220&section=header&text=SURJA%20DATTA&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEER%20%7C%20CREATOR%20%7C%20INNOVATOR&descSize=17&descAlignY=60&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:020617,50:0B1220,100:1E1B4B&height=180&section=header&text=SURJA%20DATTA&fontSize=55&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Surja Datta"/>
+</p>
+
 </p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Initializing+Creative+Engineering...;Electronics+%26+Hardware+Developer;Arduino+%7C+ESP32+%7C+IoT+%7C+Robotics;Turning+Ideas+Into+Reality;Building+Technology+For+Tomorrow." alt="Typing animation" />
 </p><p align="center">
@@ -10,7 +13,7 @@
   <a href="https://github.com/surjadatta">
     <img src="https://img.shields.io/badge/GITHUB-9B8CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=080D1A" />
   </a>
-  <a href="https://linkedin.com/in/surja-datta">
+  <a href="https://www.linkedin.com/in/surja-datta-a51529213">
     <img src="https://img.shields.io/badge/LINKEDIN-00A8E8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080D1A" />
   </a>
 </p>
@@ -39,8 +42,23 @@ mission: >
   that solve real-world problems.
 
 ---
+ "02 / PROFESSIONAL EXPERIENCE"
 
-"02 / TECHNOLOGY MATRIX"
+HONOR Authorized Service Center
+
+<p align="left">
+  <a href="https://www.honor.com/">
+    <img src="https://cdn.simpleicons.org/honor/FFFFFF" width="80" alt="HONOR Logo" />
+  </a>
+</p>Senior Engineer · Mirpur, Dhaka, Bangladesh
+
+Powered by 1000fix Services Ltd.
+
+- Smartphone diagnostics and troubleshooting
+- Hardware fault identification and repair
+- Technical support and customer service
+
+"03 / TECHNOLOGY MATRIX"
 
 PROGRAMMING & DEVELOPMENT
 
@@ -66,7 +84,7 @@ Repair| Home appliance repairing
 
 ---
 
-"03 / PROJECT ARCHIVE"
+"04 / PROJECT ARCHIVE"
 
 Selected engineering experiments and development projects.
 
@@ -104,7 +122,7 @@ An ESP32-based wireless hardware experimentation project using multiple nRF24L01
 
 ---
 
-"04 / GITHUB ANALYTICS"
+"05 / GITHUB ANALYTICS"
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=surjadatta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=00D9FF&icon_color=9B8CFF&text_color=E6EDF3&rank_icon=github" width="49%" />
@@ -113,7 +131,7 @@ An ESP32-based wireless hardware experimentation project using multiple nRF24L01
   <img src="https://streak-stats.demolab.com?user=surjadatta&theme=tokyonight&hide_border=true&background=080D1A&ring=00D9FF&fire=9B8CFF&currStreakLabel=00D9FF" width="75%" />
 </p>---
 
-"05 / CONTRIBUTION NETWORK"
+"06 / CONTRIBUTION NETWORK"
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=surjadatta&bg_color=080D1A&color=00D9FF&line=9B8CFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
@@ -137,7 +155,7 @@ My interests go beyond programming.
   <a href="https://github.com/surjadatta">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://linkedin.com/in/surja-datta">
+  <a href="https://www.linkedin.com/in/surja-datta-a51529213">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="https://surjadatta.github.io/portfolio/">
